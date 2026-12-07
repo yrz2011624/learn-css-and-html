@@ -1,0 +1,13 @@
+filename,provided asset,quiz use
+rain.png,rain.png,6 PM light rain condition icon
+sun.png,sun.png,12 PM sunny condition icon
+cloudy.png,cloudy.png,9 AM / 3 PM cloudy condition icon
+thunderstorm.png,thunderstorm.png,Optional alternate weather icon
+menu.png,menu.png,Open navigation overlay
+bell.png,bell.png,Optional notification action
+home.png,home.png,Today navigation
+map icon.png,map icon.png,Location indicator
+calendar.png,calendar.png,Forecast navigation
+clock.png,clock.png,Optional time detail
+rain background.jpg,rain background.jpg,Optional rain-detail photo
+city background.jpg,city background.jpg,Today hero photo — New York skyline
