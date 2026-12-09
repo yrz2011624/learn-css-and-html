@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 350" role="img" aria-labelledby="title desc">
+  <title id="title">Coding workspace illustration</title><desc id="desc">A laptop displaying colored lines of code, with small HTML and CSS cards.</desc>
+  <rect width="480" height="350" rx="22" fill="#c8e3d8"/>
+  <circle cx="400" cy="56" r="85" fill="#e3f0d9"/><circle cx="36" cy="312" r="75" fill="#b4d8c9"/>
+  <path d="M40 70h30m-15-15v30M410 281h22m-11-11v22" stroke="#78b0a0" stroke-width="3" stroke-linecap="round"/>
+  <rect x="76" y="76" width="328" height="216" rx="17" fill="#0f393f" opacity=".12" transform="translate(4 8)"/>
+  <rect x="76" y="76" width="328" height="216" rx="17" fill="#1c4148"/>
+  <rect x="89" y="91" width="302" height="184" rx="8" fill="#19313a"/>
+  <rect x="89" y="91" width="302" height="27" rx="8" fill="#2a5055"/>
+  <circle cx="104" cy="105" r="4" fill="#f4bf87"/><circle cx="116" cy="105" r="4" fill="#e8d999"/><circle cx="128" cy="105" r="4" fill="#82c8ad"/>
+  <g fill="none" stroke-linecap="round" stroke-width="7">
+    <path d="M116 139h37m13 0h68" stroke="#e2b77a"/>
+    <path d="M137 159h44m14 0h120" stroke="#80c8af"/>
+    <path d="M137 179h66m14 0h39" stroke="#91b6df"/>
+    <path d="M158 199h102m14 0h41" stroke="#f4d8a2"/>
+    <path d="M137 219h47m14 0h91" stroke="#80c8af"/>
+    <path d="M116 239h54" stroke="#e2b77a"/>
+  </g>
+  <path d="M61 284h358l-22 25H83z" fill="#f0eee4"/><path d="M61 284h358" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="207" y="285" width="66" height="7" rx="3" fill="#a7b8b4"/>
+  <g transform="translate(29 34) rotate(-8 63 32)"><rect width="126" height="64" rx="12" fill="#fffaf0"/><text x="63" y="39" font-family="system-ui,sans-serif" font-size="24" font-weight="700" fill="#165e57" text-anchor="middle">&lt;HTML&gt;</text></g>
+  <g transform="translate(328 228) rotate(8 58 31)"><rect width="116" height="62" rx="12" fill="#f4dca2"/><text x="58" y="38" font-family="system-ui,sans-serif" font-size="24" font-weight="700" fill="#23494a" text-anchor="middle">CSS</text></g>
+</svg>
